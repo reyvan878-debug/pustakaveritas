@@ -1,0 +1,6 @@
+{
+  "name": "PustakaVeritas — Asisten Riset Skripsi Anti-Halusinasi",
+  "description": "Asisten riset akademik berbasis AI dengan pencarian web terverifikasi, pelabelan validasi referensi (A/B/C), pemeringkatan prioritas literatur, dan penyusunan draf kajian pustaka skripsi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
