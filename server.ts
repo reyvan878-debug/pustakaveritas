@@ -1023,8 +1023,10 @@ function aiRateLimiter(req: Request, res: Response, next: () => void) {
   next();
 }
 
+const app = express();
+export default app;
+
 async function startServer() {
-  const app = express();
   app.set('trust proxy', 1);
   app.use(express.json({ limit: '2mb' }));
 
@@ -1219,6 +1221,8 @@ ATURAN ANTI-HALUSINASI PENULISAN DRAF:
       res.status(status).json({ error: message });
     }
   });
+
+  if (process.env.VERCEL) return;
 
   if (process.env.NODE_ENV !== 'production') {
     const { createServer: createViteServer } = await import('vite');
